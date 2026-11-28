@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdict — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each price checked on 28 Nov 2026 and graded on whether it is really a deal.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY · CYBER MONDAY · 28 NOV 2026</p>
+    <h1>Verdict</h1>
+    <p class="tagline">Every price checked. Every deal graded. No invented bargains.</p>
+    <p class="intro">Seventeen real Black Friday deals from Amazon, Best Buy, Walmart and Target. Each one lists its sale price, its usual price, the discount, a link to the product at its store, and the time its price was checked — plus an honest verdict on whether the cut is really worth it.</p>
+  </div>
+</header>
+
+<section class="top-strip" aria-label="Biggest discounts">
+  <h2>Biggest cuts right now</h2>
+  <ol id="top-deals"></ol>
+</section>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-label" for="search">Search deals</label>
+    <input id="search" type="search" placeholder="Try “airpods”, “TV”, “watch”… " autocomplete="off">
+    <div class="filters">
+      <label>Category
+        <span id="category-chips" class="chips"></span>
+      </label>
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Minimum discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="15">15% off or more</option>
+          <option value="25">25% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="price-low">Lowest price first</option>
+          <option value="price-high">Highest price first</option>
+        </select>
+      </label>
+    </div>
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+  </section>
+
+  <section id="deal-grid" class="deal-grid" aria-label="Deals"></section>
+
+  <section class="method" aria-label="How deals were checked">
+    <h2>How each deal was checked</h2>
+    <p id="checked-line"></p>
+    <ul>
+      <li><strong>Read on the store's own page</strong> — the Hisense TV, LG OLED and Sony headphones were read directly on bestbuy.com; the iPad, MacBook Neo, Apple Watch and AirPods Max were read on target.com.</li>
+      <li><strong>Confirmed by two or more deal sources</strong> — Amazon and Walmart block direct page reads, so those prices come from The Shortcut, 9to5Toys, Benzinga and TechResearchOnline, each naming the store, and agree across sources.</li>
+      <li><strong>Nothing invented</strong> — deals that could not be verified were left out, even when the price looked good. Discounts are computed from the two prices, never typed in.</li>
+      <li><strong>The verdict is honest</strong> — STEAL means 50%+ off, STRONG 25–49%, SOLID 15–24%, MILD under 15%. A small cut on a brand-new product is labelled MILD, not dressed up.</li>
+    </ul>
+    <p class="fine">Prices were checked once, on Black Friday itself. Stores can change prices or sell out — open the store link to confirm the price before you buy. Verdict is an independent site; it is not affiliated with Amazon, Best Buy, Walmart, Target, Apple, Samsung, Sony, Nintendo or any brand named here.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Verdict — a Black Friday deal finder. Built 28 Nov 2026. Prices in US dollars.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
